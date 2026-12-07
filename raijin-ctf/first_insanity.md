@@ -13,7 +13,7 @@ When i opened the challenge i thought it's easy cuz it's just 50 points but i wa
 
 ## Solution
 
-The reason why i solved this is i remember on infotech-2026 there was one challenge that looks the same it uses leetspeak so i tried different flag formats using the existing text in the description.
+The reason how I solved this is, I remember on infotech-2026 there was one challenge that looks the same it uses leetspeak so i tried different flag formats using the existing text in the description.
 
 
 ```text
