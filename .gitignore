@@ -1,0 +1,6 @@
+Thumbs.db
+.DS_Store
+*.swp
+.vscode/
+__pycache__/
+*.pyc
